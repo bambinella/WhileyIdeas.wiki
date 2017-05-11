@@ -1,1 +1,1 @@
-* **Verified minimal backend with unoptimized codegen**: a simple backend in Whiley that generates unoptimized assembly in the most plain and simple manner to ensure correctness being a reality.
+* **Verified minimal backend with unoptimized codegen**: a simple backend in Whiley that generates unoptimized assembly in the most plain and simple manner to ensure correctness being a reality. See: [compcert (inria.fr)]( http://compcert.inria.fr/compcert-C.html)
