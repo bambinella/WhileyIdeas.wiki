@@ -1,1 +1,1 @@
-* Verified minimal backend with unoptimized codegen.
+* **Verified minimal backend with unoptimized codegen**: a simple backend in Whiley that generates unoptimized assembly in the most plain and simple manner to ensure correctness being a reality.
